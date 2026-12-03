@@ -1,0 +1,6 @@
+if SHIELD_CUSTOM_MOUSE
+
+config ZMK_KEYBOARD_NAME
+    default "Custom Mouse"
+
+endif
